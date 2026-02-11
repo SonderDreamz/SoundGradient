@@ -1,0 +1,24 @@
+[analyze error] Не найден файл с тегами: Tags.txt
+Traceback (most recent call last):
+  File "c:\work stuff\Python\SoundGradient\SoundGradient_v7.py", line 797, in analyze
+    allowed_tags = load_allowed_tags(TAGS_FILE)
+  File "c:\work stuff\Python\SoundGradient\SoundGradient_v7.py", line 140, in load_allowed_tags
+    raise FileNotFoundError(f"Не найден файл с тегами: {path}")
+FileNotFoundError: Не найден файл с тегами: Tags.txt
+
+[analyze error] Не найден файл с тегами: Tags.txt
+Traceback (most recent call last):
+  File "c:\work stuff\Python\SoundGradient\SoundGradient_v7.py", line 797, in analyze
+    allowed_tags = load_allowed_tags(TAGS_FILE)
+  File "c:\work stuff\Python\SoundGradient\SoundGradient_v7.py", line 140, in load_allowed_tags
+    raise FileNotFoundError(f"Не найден файл с тегами: {path}")
+FileNotFoundError: Не найден файл с тегами: Tags.txt
+
+[analyze error] Не найден файл с тегами: Tags.txt
+Traceback (most recent call last):
+  File "c:\work stuff\Python\SoundGradient\SoundGradient_v7.py", line 797, in analyze
+    allowed_tags = load_allowed_tags(TAGS_FILE)
+  File "c:\work stuff\Python\SoundGradient\SoundGradient_v7.py", line 140, in load_allowed_tags
+    raise FileNotFoundError(f"Не найден файл с тегами: {path}")
+FileNotFoundError: Не найден файл с тегами: Tags.txt
+
